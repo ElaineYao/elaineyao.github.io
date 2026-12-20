@@ -26,6 +26,7 @@ service_items = 7
 
 # Links to author webpages
 author = [
+  { name = "David Bindel", link = "https://www.cs.cornell.edu/~bindel/"},
   { name = "Aastha Mehta", link = "https://aasthakm.github.io/"},
   { name = "Gargi Mitra", link = "https://gargi-mitra.github.io/website/" },
   { name = "Saikat Dutta", link = "https://www.cs.cornell.edu/~saikatd/" },
